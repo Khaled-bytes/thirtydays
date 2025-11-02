@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">30 Days of Fitness</string>
+
+    <string name="day1">Day 1</string>
+    <string name="title1">Warm-Up Walk</string>
+    <string name="desc1">Brisk 10-minute walk to get blood flowing.</string>
+
+    <string name="day2">Day 2</string>
+    <string name="title2">Bodyweight Squats</string>
+    <string name="desc2">3 sets of 12 squats – focus on form.</string>
+
+    <string name="day3">Day 3</string>
+    <string name="title3">Push-Ups</string>
+    <string name="desc3">3 sets of 8-10 (knee or full).</string>
+
+    <string name="day4">Day 4</string>
+    <string name="title4">Plank Hold</string>
+    <string name="desc4">Hold plank for 20-30 seconds, 3 rounds.</string>
+
+    <string name="day5">Day 5</string>
+    <string name="title5">Jumping Jacks</string>
+    <string name="desc5">3 sets of 30 seconds.</string>
+
+    <string name="day6">Day 6</string>
+    <string name="title6">Lunges</string>
+    <string name="desc6">3 sets of 10 per leg.</string>
+
+    <string name="day7">Day 7</string>
+    <string name="title7">Rest and Stretch</string>
+    <string name="desc7">Full-body stretch routine.</string>
+
+    <string name="day8">Day 8</string>
+    <string name="title8">Mountain Climbers</string>
+    <string name="desc8">3 sets of 20 seconds.</string>
+
+    <string name="day9">Day 9</string>
+    <string name="title9">Wall Sit</string>
+    <string name="desc9">Hold 30-45 seconds, 3 rounds.</string>
+
+    <string name="day10">Day 10</string>
+    <string name="title10">Burpees</string>
+    <string name="desc10">3 sets of 8 (modify if needed).</string>
+
+    <string name="day11">Day 11</string>
+    <string name="title11">Side Plank</string>
+    <string name="desc11">20 sec each side, 3 rounds.</string>
+
+    <string name="day12">Day 12</string>
+    <string name="title12">High Knees</string>
+    <string name="desc12">3 sets of 30 seconds.</string>
+
+    <string name="day13">Day 13</string>
+    <string name="title13">Tricep Dips (Chair)</string>
+    <string name="desc13">3 sets of 10.</string>
+
+    <string name="day14">Day 14</string>
+    <string name="title14">Active Recovery Walk</string>
+    <string name="desc14">20-minute easy walk.</string>
+
+    <string name="day15">Day 15</string>
+    <string name="title15">Glute Bridges</string>
+    <string name="desc15">3 sets of 12.</string>
+
+    <string name="day16">Day 16</string>
+    <string name="title16">Russian Twists</string>
+    <string name="desc16">3 sets of 20 (10 per side).</string>
+
+    <string name="day17">Day 17</string>
+    <string name="title17">Calf Raises</string>
+    <string name="desc17">3 sets of 15.</string>
+
+    <string name="day18">Day 18</string>
+    <string name="title18">Superman</string>
+    <string name="desc18">3 sets of 12 (hold 3 sec).</string>
+
+    <string name="day19">Day 19</string>
+    <string name="title19">Jump Rope</string>
+    <string name="desc19">3 sets of 45 seconds.</string>
+
+    <string name="day20">Day 20</string>
+    <string name="title20">Bird Dog</string>
+    <string name="desc20">3 sets of 10 per side.</string>
+
+    <string name="day21">Day 21</string>
+    <string name="title21">Rest and Yoga</string>
+    <string name="desc21">10-minute gentle yoga flow.</string>
+
+    <string name="day22">Day 22</string>
+    <string name="title22">Step-Ups</string>
+    <string name="desc22">3 sets of 12 per leg.</string>
+
+    <string name="day23">Day 23</string>
+    <string name="title23">Inchworm</string>
+    <string name="desc23">3 sets of 8.</string>
+
+    <string name="day24">Day 24</string>
+    <string name="title24">Leg Raises</string>
+    <string name="desc24">3 sets of 10.</string>
+
+    <string name="day25">Day 25</string>
+    <string name="title25">Frog Jumps</string>
+    <string name="desc25">3 sets of 10.</string>
+
+    <string name="day26">Day 26</string>
+    <string name="title26">Bicycle Crunches</string>
+    <string name="desc26">3 sets of 20 (10 per side).</string>
+
+    <string name="day27">Day 27</string>
+    <string name="title27">Skaters</string>
+    <string name="desc27">3 sets of 30 seconds.</string>
+
+    <string name="day28">Day 28</string>
+    <string name="title28">Rest and Mobility</string>
+    <string name="desc28">Full-body foam roll or stretch.</string>
+
+    <string name="day29">Day 29</string>
+    <string name="title29">Squat Jumps</string>
+    <string name="desc29">3 sets of 8.</string>
+
+    <string name="day30">Day 30</string>
+    <string name="title30">Victory Circuit</string>
+    <string name="desc30">30 sec each: Squat, Push-up, Plank, Jump Jack. 3 rounds.</string>
+</resources>
